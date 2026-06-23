@@ -1,0 +1,61 @@
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.search-input {
+  width: 99%;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid green;
+  padding: 10px;
+  text-align: left;
+}
+
+.user-table th {
+  background-color: grey;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.pagination button {
+  padding: 8px 16px;
+}
+
+.theme-btn{
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 12px;
+
+}
+
+@media (max-width: 768px) {
+  .user-table {
+    font-size: 14px;
+  }
+
+  .search-input {
+    font-size: 14px;
+  }
+}
+
